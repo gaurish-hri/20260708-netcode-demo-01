@@ -2161,8 +2161,8 @@ GameObject:
   - component: {fileID: 7702605784104687571}
   - component: {fileID: 7103240823632241827}
   - component: {fileID: 8716844117108408967}
-  - component: {fileID: -2805966880717116761}
-  - component: {fileID: -4975602719681108552}
+  - component: {fileID: 3004374794531307031}
+  - component: {fileID: -5221491589182570947}
   m_Layer: 8
   m_Name: PlayerArmature_Networked
   m_TagString: Player
@@ -2432,7 +2432,7 @@ MonoBehaviour:
   m_PlayerInput: {fileID: 7702605784104687571}
   m_StarterAssetsInputs: {fileID: 7641259941637110973}
   m_ThirdPersonController: {fileID: 3390133063762946013}
---- !u!114 &-2805966880717116761
+--- !u!114 &3004374794531307031
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2441,9 +2441,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 7239143707156309521}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8c1724b4f0830a54ca25cd68fb967228, type: 3}
+  m_Script: {fileID: 11500000, guid: e8d0727d5ae3244e3b569694d3912374, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ClientNetworkAnimator
+  m_EditorClassIdentifier: Unity.Netcode.Runtime::Unity.Netcode.Components.NetworkAnimator
   ShowTopMostFoldoutHeaderGroup: 1
   NetworkAnimatorExpanded: 0
   AuthorityMode: 0
@@ -2472,7 +2472,7 @@ MonoBehaviour:
       Synchronize: 1
       ParameterType: 1
   AnimatorParametersExpanded: 0
---- !u!114 &-4975602719681108552
+--- !u!114 &-5221491589182570947
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2481,9 +2481,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 7239143707156309521}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b990f8c17af5bcb498f9470cf6a28298, type: 3}
+  m_Script: {fileID: 11500000, guid: e96cb6065543e43c4a752faaa1468eb1, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ClientNetworkTransform
+  m_EditorClassIdentifier: Unity.Netcode.Runtime::Unity.Netcode.Components.NetworkTransform
   ShowTopMostFoldoutHeaderGroup: 1
   NetworkTransformExpanded: 0
   AutoOwnerAuthorityTickOffset: 1
